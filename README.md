@@ -1,18 +1,35 @@
-# React + Vite
+# ☕ Coffee Shop App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **coffee shop website** built with **React**, **Vite**, and **Material UI**.  
+This project showcases a stylish café landing page featuring a hero section, featured products, and smooth responsive design.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- ⚡ Built with **Vite** for fast development and optimized builds  
+- 🎨 Styled using **Material UI (MUI)** components  
+- 📱 Fully responsive layout for all screen sizes  
+- ☕ Hero section with call-to-action  
+- 🛍️ Product cards with image, description, and price  
+- 💡 Easy to customize for any café or restaurant
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## 🖼️ Preview
 
-## Expanding the ESLint configuration
+![Preview Screenshot](./src/assets/images/espresso.jpg)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+*(Replace with your site’s preview image once deployed)*
+
+---
+
+## 🧰 Tech Stack
+
+- **React** – Frontend library  
+- **Vite** – Development & build tool  
+- **Material UI (MUI)** – UI components & styling  
+- **JavaScript (ES6+)** – Language  
+- **Git & GitHub** – Version control
+
+---
